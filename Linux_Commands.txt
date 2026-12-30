@@ -1,0 +1,124 @@
+Linux:
+======
+
+It is an open-source operating system based on the Linux kernel. It is widely used in servers, cloud computing and DevOps environments. It is case sensitive. 
+
+Linux provides a command-line interface (CLI) to interact with the operating system using commands
+
+We connect to the server with SSH clients like git bash, putty etc.
+
+$ -> normal user
+
+sudo su -> root access. It can install any software. 
+
+# -> super user
+
+sudo su - -> /root -> root user home directory
+
+pwd -> present working directory
+
+/home/ec2-user -> home directory
+
+cd -> change directory or to home directory from anywhere
+
+ls -> list subdirectories
+
+ls -l -> long format alphabetical order
+
+ls -lr -> reverse alphabetical order
+
+ls -lt -> latest files on top
+
+ls -ltr -> latest files at bottom
+
+clear -> clear the screen
+
+uname -> print os/kernel information
+
+man uname -> print detailed information
+
+hidden files/folders starts with .
+
+la -lart -> hidden files and folders
+
+touch <file-name> -> create the file
+
+mkdir <folder-name> -> create a folder mkdir means make directory
+
+cat > <file-nme> -> enter the text you ant
+
+press enter and ctrl+D
+
+cat <file-name> -> read the text what you enter
+
+cat >> <file-name> -> >> means append it means cant override the previous content
+
+> -> redirection, usually overrides the previous text
+
+>> -> appends the previous text
+
+rm <file-name> -> remove the file
+
+cd <folder-name> -> we can go to the folder
+
+cd .. -> one step back
+
+rmdir <folder-name> -> remove the folder
+
+cp <source> <destination> -> It is used to copy files and directories from one location to another
+
+ex:- cp <file-name> <folder-name> -> copy the file and paste into folder
+
+mv <source> <destination> -> moving the file  and it is used the rename the files and directories
+
+ex:-mv <file> <folder> -> move the file to folder
+
+wget <file/url> -> It is used to downloading the packages
+
+curl <file/url> -> It is used to see the content inn the scrren it will not download by default and it s used to hit the API urls
+
+grep -> command to search inside the file
+
+grep <word to search> <file> -> display the matching lines
+
+-i -> case insensitive
+-v -> non matching lines
+-n -> display line numbers
+-c  -> matching line numbers count
+$-> ending character
+^ -> starting character
+grep "word to search$' file-name -> display ending word
+grep '^ word to search' file-name -> display starting word
+ctrl + r start typing you  can see the commands you used
+
+head < file-name>-> display top 10 lines default
+tail <file-name>-> display  bottom 10 lines by default
+head -n <number><file-name> -> if you want to specific number to display at top
+tail -n <number><file-name> -> if you want to specific number to display at bottom
+head -n <number> <file-name> | tail -n <number> -> display specific lines
+    <output>                      <input>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
