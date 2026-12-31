@@ -39,7 +39,7 @@ man uname -> print detailed information
 
 hidden files/folders starts with .
 
-la -lart -> hidden files and folders
+ls -lart -> hidden files and folders
 
 touch <file-name> -> create the file
 
