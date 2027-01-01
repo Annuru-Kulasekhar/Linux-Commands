@@ -1,17 +1,31 @@
-🐧 Linux Commands – Amazon Linux
+🐧 Linux Commands and Administration – Amazon Linux
 
 
 
 
 
 
-📌 About This Repository
+📌 Overview
 
-This repository contains my hands-on practice and learning notes on Linux Administration using Amazon Linux.
+This repository contains my hands-on learning, practice notes, and command references for Linux Administration using Amazon Linux.
 
-It covers essential Linux commands, system administration, user management, file permissions, package management, service management, networking, and process management.
+The purpose of this project is to develop practical Linux skills that are useful in IT Support, Application Support, Production Support, and Cloud Support environments.
 
-The goal is to develop practical Linux skills for real-world IT Support, Cloud Support, and DevOps environments.
+It includes commonly used Linux commands, system administration concepts, service management, log analysis, and basic troubleshooting techniques.
+
+🎯 Objectives
+
+Build strong Linux fundamentals.
+
+Practise Linux commands through hands-on exercises.
+
+Understand users, groups, permissions, and ownership.
+
+Learn package, service, and process management.
+
+Develop basic system and application troubleshooting skills.
+
+Prepare for Linux and Application Support interviews.
 
 📚 Topics Covered
 
@@ -19,11 +33,11 @@ The goal is to develop practical Linux skills for real-world IT Support, Cloud S
 
 Introduction to Linux
 
+Linux directory structure
+
 Basic Linux commands
 
-Directory navigation
-
-File and directory operations
+Navigation and file operations
 
 2. File and Directory Management
 
@@ -35,7 +49,7 @@ cp, mv, cat
 
 head, tail
 
-3. Text Processing
+3. Text Processing and Log Analysis
 
 grep
 
@@ -46,6 +60,8 @@ awk
 echo
 
 Pipes and redirection
+
+Searching error messages in log files
 
 4. Vim Editor
 
@@ -61,13 +77,13 @@ Saving and quitting files
 
 Creating and deleting users
 
-Creating groups
+Creating and managing groups
 
-Managing primary and supplementary groups
+Primary and supplementary groups
+
+Password management
 
 Sudo access
-
-SSH configuration
 
 6. File Permissions and Ownership
 
@@ -77,21 +93,23 @@ chown
 
 chgrp
 
-Linux permission levels
+Numeric permissions
 
-Numeric and symbolic permissions
+Symbolic permissions
+
+umask
 
 7. Package Management
 
 DNF package manager
 
-Installing packages
+Installing and removing packages
 
 Updating packages
 
-Removing packages
+Package repositories
 
-Managing dependencies
+Dependency management
 
 8. Service Management
 
@@ -107,17 +125,21 @@ systemctl enable
 
 systemctl disable
 
+Service troubleshooting
+
 9. Network Management
 
 IP addresses
 
 DNS fundamentals
 
-Common network commands
+HTTP and HTTPS
 
 Common network ports
 
-Network troubleshooting
+ping, curl, ss, dig
+
+Basic network troubleshooting
 
 10. Process Management
 
@@ -131,7 +153,9 @@ kill
 
 Foreground and background processes
 
-🛠️ Tools and Environment
+Process monitoring
+
+🛠️ Tools and Technologies
 
 Category
 
@@ -147,7 +171,7 @@ Bash
 
 Cloud Platform
 
-AWS
+AWS fundamentals
 
 Version Control
 
@@ -157,19 +181,35 @@ Repository Hosting
 
 GitHub
 
-🎯 Learning Objectives
+💻 Practical Learning
 
-Build strong Linux fundamentals.
+This repository includes command examples and notes for practising Linux administration.
 
-Practise Linux commands through hands-on exercises.
+Example commands:
 
-Understand Linux system administration.
+# Check current directory
+pwd
 
-Learn service and process management.
+# List files and directories
+ls -l
 
-Develop troubleshooting skills.
+# Search for errors in a log file
+grep -i "error" application.log
 
-Prepare for Linux Support and Cloud Support interviews.
+# Monitor live log updates
+tail -f application.log
+
+# Check disk usage
+df -h
+
+# Check memory usage
+free -h
+
+# Check running processes
+ps -ef
+
+# Check service status
+systemctl status nginx
 
 📂 Repository Structure
 
@@ -177,3 +217,23 @@ Linux-Commands/
 │
 ├── README.md
 └── Linux_Commands.md
+
+🚀 Future Learning
+
+I will continue updating this repository with:
+
+Linux disk and memory management
+
+Application log monitoring
+
+Real-time troubleshooting scenarios
+
+Linux administration interview questions
+
+Application and Production Support practice examples
+
+👨‍💻 About
+
+I am developing my technical skills in Linux, SQL, and troubleshooting to pursue opportunities in Application Support, Production Support, and Cloud Support.
+
+Learning by doing | Practising Linux | Building troubleshooting skills
