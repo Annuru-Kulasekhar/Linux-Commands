@@ -1,12 +1,19 @@
-Linux Commands – Amazon Linux
+🐧 Linux Commands – Amazon Linux
 
-Overview
 
-This repository contains my hands-on Linux practice notes, focusing on Amazon Linux commands, system administration, and troubleshooting.
 
-The purpose of this repository is to develop practical Linux skills and strengthen my understanding of Linux administration for real-world IT, Cloud Support, and DevOps environments.
 
-Topics Covered
+
+
+📌 About This Repository
+
+This repository contains my hands-on practice and learning notes on Linux Administration using Amazon Linux.
+
+It covers essential Linux commands, system administration, user management, file permissions, package management, service management, networking, and process management.
+
+The goal is to develop practical Linux skills for real-world IT Support, Cloud Support, and DevOps environments.
+
+📚 Topics Covered
 
 1. Linux Fundamentals
 
@@ -18,7 +25,7 @@ Directory navigation
 
 File and directory operations
 
-2. File Management
+2. File and Directory Management
 
 pwd, cd, ls
 
@@ -56,7 +63,7 @@ Creating and deleting users
 
 Creating groups
 
-Managing user permissions
+Managing primary and supplementary groups
 
 Sudo access
 
@@ -71,6 +78,8 @@ chown
 chgrp
 
 Linux permission levels
+
+Numeric and symbolic permissions
 
 7. Package Management
 
@@ -102,9 +111,9 @@ systemctl disable
 
 IP addresses
 
-Common network commands
+DNS fundamentals
 
-DNS basics
+Common network commands
 
 Common network ports
 
@@ -122,12 +131,49 @@ kill
 
 Foreground and background processes
 
-Environment and Tools
+🛠️ Tools and Environment
 
-Operating System: Amazon Linux
+Category
 
-Shell: Bash
+Technology
 
-Version Control: Git
+Operating System
 
-Repository Hosting: GitHub
+Amazon Linux
+
+Shell
+
+Bash
+
+Cloud Platform
+
+AWS
+
+Version Control
+
+Git
+
+Repository Hosting
+
+GitHub
+
+🎯 Learning Objectives
+
+Build strong Linux fundamentals.
+
+Practise Linux commands through hands-on exercises.
+
+Understand Linux system administration.
+
+Learn service and process management.
+
+Develop troubleshooting skills.
+
+Prepare for Linux Support and Cloud Support interviews.
+
+📂 Repository Structure
+
+Linux-Commands/
+│
+├── README.md
+└── Linux_Commands.md
