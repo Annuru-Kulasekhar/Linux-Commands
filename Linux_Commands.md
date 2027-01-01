@@ -201,6 +201,87 @@ tar -xf<file-name>.tar.gz
 
 userdel -r <user-name> -> delete the user
 
+Permissions
+=============
+
+either owner of the file or root user can only change access levels
+
+-rw-           -r--          -r--
+User/owner    Group          others
+
+notations:- u   g    o
+
+- denotes file
+R - read - 4
+W - write - 2
+X - execute - 1
+
+chmod o+w <file-name> -> chmod means change modification o+w means give write access to the others for that file 
+
+ownership
+==========
+
+chown <user> : <group>
+
+ownership can only be changed by root user. not even owner of the file can change the ownership
+
+Package management
+====================
+
+dnf install <package-name> -> install the package
+ex:- dnf install  nginx
+dnf remove <package-name> -y -> remove the package without interrupting
+dnf list installed -> displayed what software is installed and that versions
+dnf list available -> what softwares are available
+
+Service management
+==================
+
+systemctl start <service-name>
+systemctl restart <service-name>
+systemctl stop <service-name>
+systemctl status <service-name>
+systemctl enable <service-name>
+systemctl disable <service-name>
+
+systemctl status <service-name> -> to check the services is running or not
+
+Network management
+====================
+
+https -> 443
+http -> 80
+ssh -> 22
+sql -> 3306
+
+netstat -lntp -> network statics
+l -> listening
+n -> port number
+t -> transfer protocol
+p -> programs
+
+Process management
+===================
+
+ ps -> process started by current user
+ps -ef -> display server start process
+whatever task you give to Linux. first will create on PID then we work on it, give the results and complete the process
+
+two types of process:
+1. background process
+2. foreground process -> block the screen we can't do anything
+
+sleep 10 -> it is a forground process it dont work 10 seconds
+we want  command move to background process we used sleep 10 &
+
+kill PID -> which process to delete
+
+top -> displays which process is  consuming memory, cpu etc
+
+if anything is blocked get all the logs like server logs, app logs, DB logs, heap dump etc
+
+kill the process then restart services
+
 
 
 
